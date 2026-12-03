@@ -161,7 +161,3 @@ This demonstrates how SQL can support the investigation and reporting of analyti
 - The risk tiers are project-defined review priorities.
 - The three batches are simulated using one dataset.
 - The dataset may not represent the complexity of real financial transaction environments.
-
-## Disclaimer
-
-This is an educational portfolio project demonstrating Python-based data analytics, anomaly detection, automation and SQL analysis.

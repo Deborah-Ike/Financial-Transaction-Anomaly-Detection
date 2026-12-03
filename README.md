@@ -153,38 +153,6 @@ This demonstrates how SQL can support the investigation and reporting of analyti
 - Audit-focused documentation
 - Interpretation of analytical results
 
-## How to Run
-
-1. Clone or download this repository.
-2. Install the required Python packages:
-
-```bash
-pip install pandas numpy matplotlib scikit-learn joblib jupyter
-```
-
-3. Place `anomaly.csv` in the project directory.
-4. Open the Jupyter Notebook.
-5. Run the notebook cells in order.
-
-SQLite is included with Python and does not require a separate installation.
-
-## Project Structure
-
-```text
-financial-audit-anomaly-detection/
-│
-├── anomaly_detection_using_isolation_forest.ipynb
-├── anomaly.csv
-├── requirements.txt
-├── README.md
-│
-└── .gitignore
-```
-
-Generated model files and audit outputs can be recreated by running the notebook, so they do not need to be committed to the repository.
-
-Only include the dataset if its licence permits redistribution. Do not upload confidential or personally identifiable transaction data.
-
 ## Limitations
 
 - The model is unsupervised and its flagged transactions require human investigation.
@@ -196,4 +164,4 @@ Only include the dataset if its licence permits redistribution. Do not upload co
 
 ## Disclaimer
 
-This is an educational portfolio project demonstrating Python-based data analytics, anomaly detection, automation and SQL analysis. Flagged transactions are not confirmed cases of fraud and should be investigated before any audit conclusion is reached.
+This is an educational portfolio project demonstrating Python-based data analytics, anomaly detection, automation and SQL analysis.
